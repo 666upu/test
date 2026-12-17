@@ -1,0 +1,15 @@
+freertos\queue.o: ..\src\queue.c
+freertos\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+freertos\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+freertos\queue.o: ../inc/FreeRTOS.h
+freertos\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos\queue.o: ../Core/Src/FreeRTOSConfig.h
+freertos\queue.o: ../inc/projdefs.h
+freertos\queue.o: ../inc/portable.h
+freertos\queue.o: ../inc/deprecated_definitions.h
+freertos\queue.o: ../inc/portmacro.h
+freertos\queue.o: ../inc/mpu_wrappers.h
+freertos\queue.o: ../inc/task.h
+freertos\queue.o: ../inc/list.h
+freertos\queue.o: ../inc/queue.h

@@ -1,0 +1,13 @@
+freertos\croutine.o: ..\src\croutine.c
+freertos\croutine.o: ../inc/FreeRTOS.h
+freertos\croutine.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+freertos\croutine.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+freertos\croutine.o: ../Core/Src/FreeRTOSConfig.h
+freertos\croutine.o: ../inc/projdefs.h
+freertos\croutine.o: ../inc/portable.h
+freertos\croutine.o: ../inc/deprecated_definitions.h
+freertos\croutine.o: ../inc/portmacro.h
+freertos\croutine.o: ../inc/mpu_wrappers.h
+freertos\croutine.o: ../inc/task.h
+freertos\croutine.o: ../inc/list.h
+freertos\croutine.o: ../inc/croutine.h
